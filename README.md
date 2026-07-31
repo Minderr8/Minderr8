@@ -50,7 +50,7 @@
 
 <div align="center">
 
-<a href="https://instagram.com/tu-usuario"><img src="https://skillicons.dev/icons?i=instagram" width="40"/></a>
+<a href="https://instagram.com/mindervision"><img src="https://skillicons.dev/icons?i=instagram" width="40"/></a>
 <a href="mailto:tu-correo@ejemplo.com"><img src="https://skillicons.dev/icons?i=gmail" width="40"/></a>
 <a href="https://linkedin.com/in/tu-usuario"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
 
