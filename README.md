@@ -12,7 +12,7 @@
 
 ### 🧠 Sobre mí
 
-- 🎓 Estudio **Ingeniería Civil Informática** en la **Universidad San Sebastián** (Chile)
+- 🎓 Estudio **Ingeniería Civil Informática** en la **UACH** (Chile)
 - 💈 Soy dueño y operador de mi propia **barbería**
 - 🚀 Estoy construyendo mi **marca personal**, documentando el proceso como parte de mi aprendizaje (curso **GOAT ROAD**)
 - 🗂️ Organizo mi vida y proyectos en **Notion**, con 5 áreas: `Universidad` · `Barbería` · `Marca` · `Proyectos` · `Personal`
